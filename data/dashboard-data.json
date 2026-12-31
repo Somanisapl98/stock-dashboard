@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "30-12-2026 02:00:20 PM",
+  "lastUpdated": "31-12-2026 11:45:20 AM",
   "locations": [
     "Ambikapur",
     "Bilaspur",
@@ -260,7 +260,7 @@
       "PartNumber": "0088FF0LINDDC1",
       "Description": "TN-0088FF0LINDDC1-HARVESTER 102 COLLAR TYPE",
       "Location": "Raipur",
-      "AvailableQty": 36
+      "AvailableQty": 12
     },
     {
       "Brand": "DRiV - CTOH",
@@ -7357,13 +7357,6 @@
       "Brand": "DRiV - LV",
       "PartNumber": "03576PPCSD0000C1",
       "Description": "TN-03576PPCSD0000C1-M&M LCCR",
-      "Location": "Raipur",
-      "AvailableQty": 3
-    },
-    {
-      "Brand": "DRiV - LV",
-      "PartNumber": "03576PPCSD0000C1",
-      "Description": "TN-03576PPCSD0000C1-M&M LCCR",
       "Location": "Jabalpur",
       "AvailableQty": 5
     },
@@ -8583,7 +8576,7 @@
       "PartNumber": "05815PPCSDCG00C1",
       "Description": "TN-05815PPCSDCG00C1-HARVESTOR B SERIES EURO III MOD - 05816PPCSD (BLACK)",
       "Location": "Indore",
-      "AvailableQty": 34
+      "AvailableQty": 33
     },
     {
       "Brand": "DRiV - CTOH",
@@ -8730,7 +8723,7 @@
       "PartNumber": "05909MPLSD0000C1",
       "Description": "TN-05909MPLSD0000C1-MODEL-SONALIKA DIA 102 CYLINDER KIT",
       "Location": "Indore",
-      "AvailableQty": 29
+      "AvailableQty": 32
     },
     {
       "Brand": "DRiV - LV",
@@ -9017,7 +9010,7 @@
       "PartNumber": "07308PPCSD0000C1",
       "Description": "TN-07308PPCSD0000C1-HINO 6DTI EURO-III 87KW",
       "Location": "Indore",
-      "AvailableQty": 50
+      "AvailableQty": 49
     },
     {
       "Brand": "DRiV - CTOH",
@@ -9345,6 +9338,13 @@
       "Brand": "WABCO",
       "PartNumber": "100101670",
       "Description": "WB-100101670-160 cc Compressor",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100101670",
+      "Description": "WB-100101670-160 cc Compressor",
       "Location": "Indore",
       "AvailableQty": 1
     },
@@ -9429,6 +9429,13 @@
       "Brand": "WABCO",
       "PartNumber": "100135572",
       "Description": "WB-100135572-End Cover - Machining",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100135572",
+      "Description": "WB-100135572-End Cover - Machining",
       "Location": "Indore",
       "AvailableQty": 2
     },
@@ -9443,7 +9450,21 @@
       "Brand": "WABCO",
       "PartNumber": "100136751",
       "Description": "WB-100136751-CYLINDER HEAD",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100136751",
+      "Description": "WB-100136751-CYLINDER HEAD",
       "Location": "Indore",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100136781",
+      "Description": "WB-100136781-Connecting Rod for M 101200",
+      "Location": "Raipur",
       "AvailableQty": 1
     },
     {
@@ -9466,6 +9487,20 @@
       "Description": "WB-100250560-LPI SWITCH SIN.TERMINAL",
       "Location": "Neemuch",
       "AvailableQty": 3
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100301920",
+      "Description": "WB-100301920-UNLOADER VALVE WITH TI",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100301920",
+      "Description": "WB-100301920-UNLOADER VALVE WITH TI",
+      "Location": "Korba",
+      "AvailableQty": 1
     },
     {
       "Brand": "WABCO",
@@ -9499,6 +9534,13 @@
       "Brand": "WABCO",
       "PartNumber": "100302910",
       "Description": "WB-100302910-QUADRUPLE SYSTEM PROTECTION VALVE",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100302910",
+      "Description": "WB-100302910-QUADRUPLE SYSTEM PROTECTION VALVE",
       "Location": "Ambikapur",
       "AvailableQty": 1
     },
@@ -9541,6 +9583,13 @@
       "Brand": "WABCO",
       "PartNumber": "100302930",
       "Description": "WB-100302930-RE 6 RELAY EMERGENCY VALVE",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100302930",
+      "Description": "WB-100302930-RE 6 RELAY EMERGENCY VALVE",
       "Location": "Indore",
       "AvailableQty": 2
     },
@@ -9557,6 +9606,13 @@
       "Description": "WB-100302930-RE 6 RELAY EMERGENCY VALVE",
       "Location": "Neemuch",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100302970",
+      "Description": "WB-100302970-RELAY VALVE",
+      "Location": "Raipur",
+      "AvailableQty": 2
     },
     {
       "Brand": "WABCO",
@@ -9606,6 +9662,13 @@
       "Description": "WB-100303650-G.H.C. VALVE WITH LPI SWITCH",
       "Location": "Neemuch",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100303670",
+      "Description": "WB-100303670-GRADUATED HAND CONTROL VALVE",
+      "Location": "Raipur",
+      "AvailableQty": 2
     },
     {
       "Brand": "WABCO",
@@ -9674,6 +9737,13 @@
       "Brand": "WABCO",
       "PartNumber": "100305930",
       "Description": "WB-100305930-DRYING AND DISTRIBUTION UNIT",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100305930",
+      "Description": "WB-100305930-DRYING AND DISTRIBUTION UNIT",
       "Location": "Indore",
       "AvailableQty": 1
     },
@@ -9730,6 +9800,13 @@
       "Brand": "WABCO",
       "PartNumber": "100305970",
       "Description": "WB-100305970-Magnetic Valve - 12V",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100305970",
+      "Description": "WB-100305970-Magnetic Valve - 12V",
       "Location": "Jabalpur",
       "AvailableQty": 1
     },
@@ -9739,6 +9816,13 @@
       "Description": "WB-100305970-Magnetic Valve - 12V",
       "Location": "Neemuch",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100306430",
+      "Description": "WB-100306430-Quick Relase Valve",
+      "Location": "Raipur",
+      "AvailableQty": 2
     },
     {
       "Brand": "WABCO",
@@ -9770,6 +9854,20 @@
     },
     {
       "Brand": "WABCO",
+      "PartNumber": "100307180",
+      "Description": "WB-100307180-Inversion Relay Valve",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100307550",
+      "Description": "WB-100307550-Q.S.P.Valve",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
       "PartNumber": "100307550",
       "Description": "WB-100307550-Q.S.P.Valve",
       "Location": "Indore",
@@ -9781,6 +9879,13 @@
       "Description": "WB-100307550-Q.S.P.Valve",
       "Location": "Jabalpur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100307550",
+      "Description": "WB-100307550-Q.S.P.Valve",
+      "Location": "Neemuch",
+      "AvailableQty": 1
     },
     {
       "Brand": "WABCO",
@@ -9835,6 +9940,13 @@
       "Brand": "WABCO",
       "PartNumber": "100311730",
       "Description": "WB-100311730-UNLOADER PLUNGER ASSEMBLY",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100311730",
+      "Description": "WB-100311730-UNLOADER PLUNGER ASSEMBLY",
       "Location": "Ambikapur",
       "AvailableQty": 1
     },
@@ -9857,6 +9969,27 @@
       "PartNumber": "100311730",
       "Description": "WB-100311730-UNLOADER PLUNGER ASSEMBLY",
       "Location": "Neemuch",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100450210",
+      "Description": "WB-100450210-VACUUM BRAKE VALVE",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100450210",
+      "Description": "WB-100450210-VACUUM BRAKE VALVE",
+      "Location": "Korba",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100450210",
+      "Description": "WB-100450210-VACUUM BRAKE VALVE",
+      "Location": "Raigarh",
       "AvailableQty": 1
     },
     {
@@ -9891,6 +10024,13 @@
       "Brand": "WABCO",
       "PartNumber": "100450621",
       "Description": "WB-100450621-VACUUM BRAKE VALVE (DOUBLE DIAPHRAGM)",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100450621",
+      "Description": "WB-100450621-VACUUM BRAKE VALVE (DOUBLE DIAPHRAGM)",
       "Location": "Indore",
       "AvailableQty": 1
     },
@@ -9976,7 +10116,7 @@
       "PartNumber": "100475270",
       "Description": "WB-100475270-DIAPHRAGM",
       "Location": "Raipur",
-      "AvailableQty": 1
+      "AvailableQty": 5
     },
     {
       "Brand": "WABCO",
@@ -9984,6 +10124,13 @@
       "Description": "WB-100475270-DIAPHRAGM",
       "Location": "Jabalpur",
       "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100600900",
+      "Description": "WB-100600900-DUAL BRAKE VALVE WITH P2C",
+      "Location": "Raipur",
+      "AvailableQty": 1
     },
     {
       "Brand": "WABCO",
@@ -9998,6 +10145,13 @@
       "Description": "WB-100601070-DUAL BRAKE VALVE (REDUCED BIAS)",
       "Location": "Jabalpur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100601130",
+      "Description": "WB-100601130-Dual Brake Valve with treadle (VOSS)",
+      "Location": "Raipur",
+      "AvailableQty": 2
     },
     {
       "Brand": "WABCO",
@@ -10038,6 +10192,13 @@
       "Brand": "WABCO",
       "PartNumber": "100601450",
       "Description": "WB-100601450-Dual Brake Valve with treadle (VOSS)",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100601450",
+      "Description": "WB-100601450-Dual Brake Valve with treadle (VOSS)",
       "Location": "Indore",
       "AvailableQty": 1
     },
@@ -10046,6 +10207,13 @@
       "PartNumber": "100601450",
       "Description": "WB-100601450-Dual Brake Valve with treadle (VOSS)",
       "Location": "Jabalpur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100601670",
+      "Description": "WB-100601670-DUAL BRAKE VALVE",
+      "Location": "Raipur",
       "AvailableQty": 1
     },
     {
@@ -10094,8 +10262,22 @@
       "Brand": "WABCO",
       "PartNumber": "100800710",
       "Description": "WB-100800710-LEVER CONTROL VALVE",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100800710",
+      "Description": "WB-100800710-LEVER CONTROL VALVE",
       "Location": "Indore",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100843220",
+      "Description": "WB-100843220-DIAPHRAGM",
+      "Location": "Raipur",
+      "AvailableQty": 5
     },
     {
       "Brand": "WABCO",
@@ -10143,6 +10325,13 @@
       "Brand": "WABCO",
       "PartNumber": "100843310",
       "Description": "WB-100843310-DIAPHRAGM",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100843310",
+      "Description": "WB-100843310-DIAPHRAGM",
       "Location": "Ambikapur",
       "AvailableQty": 3
     },
@@ -10178,6 +10367,13 @@
       "Brand": "WABCO",
       "PartNumber": "100843311",
       "Description": "WB-100843311-Diaphragm Type 20",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100843311",
+      "Description": "WB-100843311-Diaphragm Type 20",
       "Location": "Ambikapur",
       "AvailableQty": 3
     },
@@ -10208,6 +10404,13 @@
       "Description": "WB-100843311-Diaphragm Type 20",
       "Location": "Neemuch",
       "AvailableQty": 3
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100843330",
+      "Description": "WB-100843330-DIAPHRAGM",
+      "Location": "Raipur",
+      "AvailableQty": 5
     },
     {
       "Brand": "WABCO",
@@ -10269,7 +10472,21 @@
       "Brand": "WABCO",
       "PartNumber": "100870031",
       "Description": "WB-100870031-DIAPHRAGM",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100870031",
+      "Description": "WB-100870031-DIAPHRAGM",
       "Location": "Indore",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "100870191",
+      "Description": "WB-100870191-DIAPHRAGM - SBA",
+      "Location": "Raipur",
       "AvailableQty": 5
     },
     {
@@ -63588,6 +63805,13 @@
       "Brand": "WABCO",
       "PartNumber": "300001185",
       "Description": "WB-300001185-REPAIR KIT - WCSC 160 MINOR",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300001185",
+      "Description": "WB-300001185-REPAIR KIT - WCSC 160 MINOR",
       "Location": "Jabalpur",
       "AvailableQty": 5
     },
@@ -63674,6 +63898,13 @@
       "Description": "WB-300001202-REPAIR KIT - CYLINDER HEAD",
       "Location": "Jabalpur",
       "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300001202",
+      "Description": "WB-300001202-REPAIR KIT - CYLINDER HEAD",
+      "Location": "Neemuch",
+      "AvailableQty": 2
     },
     {
       "Brand": "WABCO",
@@ -63882,6 +64113,13 @@
       "Brand": "WABCO",
       "PartNumber": "300001509",
       "Description": "WB-300001509-Modified Piston Assembly Ring Repair Kit",
+      "Location": "Korba",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300001509",
+      "Description": "WB-300001509-Modified Piston Assembly Ring Repair Kit",
       "Location": "Raigarh",
       "AvailableQty": 2
     },
@@ -63924,6 +64162,13 @@
       "Brand": "WABCO",
       "PartNumber": "300002037",
       "Description": "WB-300002037-Daimler 4 inch Clutch Servo Major Kit",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300002037",
+      "Description": "WB-300002037-Daimler 4 inch Clutch Servo Major Kit",
       "Location": "Indore",
       "AvailableQty": 2
     },
@@ -64001,6 +64246,13 @@
       "Brand": "WABCO",
       "PartNumber": "300003049",
       "Description": "WB-300003049-REPAIR KIT - UNLOADER VALVE WITH TI",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003049",
+      "Description": "WB-300003049-REPAIR KIT - UNLOADER VALVE WITH TI",
       "Location": "Ambikapur",
       "AvailableQty": 2
     },
@@ -64030,6 +64282,13 @@
       "PartNumber": "300003049",
       "Description": "WB-300003049-REPAIR KIT - UNLOADER VALVE WITH TI",
       "Location": "Khandwa",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003064",
+      "Description": "WB-300003064-REPAIT KIT - GRAD.HAND CONTROL VALVE",
+      "Location": "Raipur",
       "AvailableQty": 5
     },
     {
@@ -64101,6 +64360,13 @@
       "Description": "WB-300003065-REPAIR KIT - QUADRUPLE SYSTEM PROD. VALVE",
       "Location": "Jabalpur",
       "AvailableQty": 4
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003065",
+      "Description": "WB-300003065-REPAIR KIT - QUADRUPLE SYSTEM PROD. VALVE",
+      "Location": "Neemuch",
+      "AvailableQty": 2
     },
     {
       "Brand": "WABCO",
@@ -64197,6 +64463,13 @@
       "Brand": "WABCO",
       "PartNumber": "300003078",
       "Description": "WB-300003078-REPAIR KIT - AIR DRYER MINOR",
+      "Location": "Raipur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003078",
+      "Description": "WB-300003078-REPAIR KIT - AIR DRYER MINOR",
       "Location": "Indore",
       "AvailableQty": 10
     },
@@ -64209,6 +64482,20 @@
     },
     {
       "Brand": "WABCO",
+      "PartNumber": "300003078",
+      "Description": "WB-300003078-REPAIR KIT - AIR DRYER MINOR",
+      "Location": "Neemuch",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003079",
+      "Description": "WB-300003079-REPAIR KIT -",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
       "PartNumber": "300003079",
       "Description": "WB-300003079-REPAIR KIT -",
       "Location": "Ambikapur",
@@ -64288,6 +64575,13 @@
       "Brand": "WABCO",
       "PartNumber": "300003087",
       "Description": "WB-300003087-INVERSION RELAY VALVE KIT",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003087",
+      "Description": "WB-300003087-INVERSION RELAY VALVE KIT",
       "Location": "Ambikapur",
       "AvailableQty": 2
     },
@@ -64325,6 +64619,13 @@
       "Description": "WB-300003087-INVERSION RELAY VALVE KIT",
       "Location": "Neemuch",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003089",
+      "Description": "WB-300003089-REPAIR KIT - Q.R.VALVE WITH DIAPHRAGM",
+      "Location": "Raipur",
+      "AvailableQty": 5
     },
     {
       "Brand": "WABCO",
@@ -64400,6 +64701,13 @@
       "Brand": "WABCO",
       "PartNumber": "300003117",
       "Description": "WB-300003117-DDU-Unloader Plunger Kit",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003117",
+      "Description": "WB-300003117-DDU-Unloader Plunger Kit",
       "Location": "Ambikapur",
       "AvailableQty": 1
     },
@@ -64435,6 +64743,13 @@
       "Brand": "WABCO",
       "PartNumber": "300003165",
       "Description": "WB-300003165-Air Dryer Major Repair Kit",
+      "Location": "Raipur",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003165",
+      "Description": "WB-300003165-Air Dryer Major Repair Kit",
       "Location": "Ambikapur",
       "AvailableQty": 1
     },
@@ -64464,6 +64779,13 @@
       "PartNumber": "300003165",
       "Description": "WB-300003165-Air Dryer Major Repair Kit",
       "Location": "Jabalpur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300003165",
+      "Description": "WB-300003165-Air Dryer Major Repair Kit",
+      "Location": "Neemuch",
       "AvailableQty": 2
     },
     {
@@ -64519,6 +64841,13 @@
       "Brand": "WABCO",
       "PartNumber": "300006017",
       "Description": "WB-300006017-REPAIR KIT - DUAL BRAKE VALVE MAJOR",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300006017",
+      "Description": "WB-300006017-REPAIR KIT - DUAL BRAKE VALVE MAJOR",
       "Location": "Indore",
       "AvailableQty": 2
     },
@@ -64548,6 +64877,20 @@
       "PartNumber": "300006045",
       "Description": "WB-300006045-DBV - Repair Kit",
       "Location": "Jabalpur",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300006045",
+      "Description": "WB-300006045-DBV - Repair Kit",
+      "Location": "Neemuch",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300006051",
+      "Description": "WB-300006051-FBV with Plunger Repair Kit",
+      "Location": "Raipur",
       "AvailableQty": 3
     },
     {
@@ -64596,6 +64939,13 @@
       "Brand": "WABCO",
       "PartNumber": "300025024",
       "Description": "WB-300025024-REPAIR KIT - SPRING BRAKE ACTUATOR MAJOR",
+      "Location": "Neemuch",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300025024",
+      "Description": "WB-300025024-REPAIR KIT - SPRING BRAKE ACTUATOR MAJOR",
       "Location": "Khandwa",
       "AvailableQty": 2
     },
@@ -64611,6 +64961,13 @@
       "PartNumber": "300025025",
       "Description": "WB-300025025-REPAIR KIT - SPRING BRAKE ACTUATOR MAJOR",
       "Location": "Neemuch",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300025027",
+      "Description": "WB-300025027-REPAIR KIT - SPRING BRAKE ACTUATOR",
+      "Location": "Raipur",
       "AvailableQty": 2
     },
     {
@@ -64646,6 +65003,13 @@
       "PartNumber": "300025027",
       "Description": "WB-300025027-REPAIR KIT - SPRING BRAKE ACTUATOR",
       "Location": "Jabalpur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300025027",
+      "Description": "WB-300025027-REPAIR KIT - SPRING BRAKE ACTUATOR",
+      "Location": "Neemuch",
       "AvailableQty": 2
     },
     {
@@ -64674,6 +65038,13 @@
       "PartNumber": "300025056",
       "Description": "WB-300025056-SBA Minor Kit type 24/75",
       "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "300025056",
+      "Description": "WB-300025056-SBA Minor Kit type 24/75",
+      "Location": "Bilaspur",
       "AvailableQty": 2
     },
     {
@@ -65415,6 +65786,13 @@
       "Brand": "WABCO",
       "PartNumber": "350023000",
       "Description": "WB-350023000-REPAIR KIT - CYL. HEAD CONVERSION 94 DIA",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "350023000",
+      "Description": "WB-350023000-REPAIR KIT - CYL. HEAD CONVERSION 94 DIA",
       "Location": "Indore",
       "AvailableQty": 5
     },
@@ -65430,6 +65808,13 @@
       "PartNumber": "350023000",
       "Description": "WB-350023000-REPAIR KIT - CYL. HEAD CONVERSION 94 DIA",
       "Location": "Neemuch",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "350023003",
+      "Description": "WB-350023003-TCL Top Port Head Assy Kit",
+      "Location": "Raipur",
       "AvailableQty": 1
     },
     {
@@ -65487,6 +65872,20 @@
       "Description": "WB-350023005-HINO AC head",
       "Location": "Jabalpur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "350023005",
+      "Description": "WB-350023005-HINO AC head",
+      "Location": "Neemuch",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "350023039",
+      "Description": "WB-350023039-Cylinder head Assy Kit",
+      "Location": "Raipur",
+      "AvailableQty": 2
     },
     {
       "Brand": "WABCO",
@@ -65576,8 +65975,22 @@
       "Brand": "WABCO",
       "PartNumber": "350026062",
       "Description": "WB-350026062-MSA Retro kit for TML",
+      "Location": "Raipur",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "350026062",
+      "Description": "WB-350026062-MSA Retro kit for TML",
       "Location": "Jabalpur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "350030070",
+      "Description": "WB-350030070-BC Type 20 -Trailer Kit",
+      "Location": "Raipur",
+      "AvailableQty": 1
     },
     {
       "Brand": "WABCO",
@@ -65892,7 +66305,7 @@
       "PartNumber": "3793308",
       "Description": "HOLSET-3793308-CHRA-HX35W",
       "Location": "Raipur",
-      "AvailableQty": 10
+      "AvailableQty": 9
     },
     {
       "Brand": "HOLSET",
@@ -66059,6 +66472,13 @@
       "Brand": "WABCO",
       "PartNumber": "4006092260",
       "Description": "WB-4006092260-SET PART NO 100900750",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006092260",
+      "Description": "WB-4006092260-SET PART NO 100900750",
       "Location": "Ambikapur",
       "AvailableQty": 2
     },
@@ -66088,6 +66508,20 @@
       "PartNumber": "4006092260",
       "Description": "WB-4006092260-SET PART NO 100900750",
       "Location": "Jabalpur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006092260",
+      "Description": "WB-4006092260-SET PART NO 100900750",
+      "Location": "Neemuch",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006092270",
+      "Description": "WB-4006092270-SET PART NO 100902020",
+      "Location": "Raipur",
       "AvailableQty": 2
     },
     {
@@ -66143,6 +66577,13 @@
       "Brand": "WABCO",
       "PartNumber": "4006092300",
       "Description": "WB-4006092300-SET PART NO 100902580",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006092300",
+      "Description": "WB-4006092300-SET PART NO 100902580",
       "Location": "Ambikapur",
       "AvailableQty": 2
     },
@@ -66179,6 +66620,13 @@
       "PartNumber": "4006092300",
       "Description": "WB-4006092300-SET PART NO 100902580",
       "Location": "Neemuch",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006092310",
+      "Description": "WB-4006092310-SET PART NO 100903460",
+      "Location": "Raipur",
       "AvailableQty": 2
     },
     {
@@ -66262,7 +66710,21 @@
       "Brand": "WABCO",
       "PartNumber": "4006094160",
       "Description": "WB-4006094160-Drain Valve with o rings Set of 15nos",
+      "Location": "Neemuch",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006094160",
+      "Description": "WB-4006094160-Drain Valve with o rings Set of 15nos",
       "Location": "Khandwa",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006094170",
+      "Description": "WB-4006094170-SBA Ty 24/24 Repair kit - Minor Set of 10",
+      "Location": "Raipur",
       "AvailableQty": 2
     },
     {
@@ -66278,6 +66740,13 @@
       "Description": "WB-4006094170-SBA Ty 24/24 Repair kit - Minor Set of 10",
       "Location": "Jabalpur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006094180",
+      "Description": "WB-4006094180-Ty 24 Diaphragm Set of 10nos",
+      "Location": "Raipur",
+      "AvailableQty": 5
     },
     {
       "Brand": "WABCO",
@@ -66311,6 +66780,13 @@
       "Brand": "WABCO",
       "PartNumber": "4006094190",
       "Description": "WB-4006094190-Ty 12 Diaphragm Set of 10nos",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006094190",
+      "Description": "WB-4006094190-Ty 12 Diaphragm Set of 10nos",
       "Location": "Ambikapur",
       "AvailableQty": 2
     },
@@ -66346,6 +66822,13 @@
       "Brand": "WABCO",
       "PartNumber": "4006098590",
       "Description": "WB-4006098590-SPL SBA TATA",
+      "Location": "Raipur",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006098590",
+      "Description": "WB-4006098590-SPL SBA TATA",
       "Location": "Indore",
       "AvailableQty": 5
     },
@@ -66367,8 +66850,29 @@
       "Brand": "WABCO",
       "PartNumber": "4006131380",
       "Description": "WB-4006131380-Set, Foundation Brake and Actuation",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006131380",
+      "Description": "WB-4006131380-Set, Foundation Brake and Actuation",
+      "Location": "Korba",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006131380",
+      "Description": "WB-4006131380-Set, Foundation Brake and Actuation",
       "Location": "Jabalpur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4006131400",
+      "Description": "WB-4006131400-Set, Foundation Brake and Actuation",
+      "Location": "Raipur",
+      "AvailableQty": 5
     },
     {
       "Brand": "WABCO",
@@ -66417,7 +66921,7 @@
       "PartNumber": "4030816",
       "Description": "HOLSET-4030816-CHRA-HX35W",
       "Location": "Raipur",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "HOLSET",
@@ -66459,7 +66963,7 @@
       "PartNumber": "4032103",
       "Description": "HOLSET-4032103-CHRA-HX35",
       "Location": "Raipur",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "HOLSET",
@@ -67078,6 +67582,13 @@
       "AvailableQty": 1
     },
     {
+      "Brand": "WABCO",
+      "PartNumber": "4111548002",
+      "Description": "WB-4111548002-Cylinder Head assy",
+      "Location": "Neemuch",
+      "AvailableQty": 2
+    },
+    {
       "Brand": "TATA Motors",
       "PartNumber": "429250964095",
       "Description": "AXIAL FAN 24V BASICWG-14034-00 BS6",
@@ -67125,6 +67636,13 @@
       "Description": "WB-4324150922-Repair Kit",
       "Location": "Raipur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4332250440",
+      "Description": "WB-4332250440-ASA",
+      "Location": "Raipur",
+      "AvailableQty": 4
     },
     {
       "Brand": "WABCO",
@@ -67284,6 +67802,13 @@
       "Brand": "WABCO",
       "PartNumber": "4611001042",
       "Description": "WB-4611001042-Kit: Valve",
+      "Location": "Bilaspur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4611001042",
+      "Description": "WB-4611001042-Kit: Valve",
       "Location": "Ambikapur",
       "AvailableQty": 5
     },
@@ -67312,6 +67837,13 @@
       "Brand": "WABCO",
       "PartNumber": "4631000010",
       "Description": "WB-4631000010-LACV-5.6 Bar",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4631000010",
+      "Description": "WB-4631000010-LACV-5.6 Bar",
       "Location": "Indore",
       "AvailableQty": 1
     },
@@ -67328,6 +67860,13 @@
       "Description": "WB-4674000010-Load Detection Valve",
       "Location": "Raipur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "4674000010",
+      "Description": "WB-4674000010-Load Detection Valve",
+      "Location": "Bilaspur",
+      "AvailableQty": 1
     },
     {
       "Brand": "WABCO",
@@ -67373,6 +67912,13 @@
     },
     {
       "Brand": "WABCO",
+      "PartNumber": "4700530280",
+      "Description": "WB-4700530280-Master Cylinder",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
       "PartNumber": "4721951320",
       "Description": "WB-4721951320-Solenoid Modulator Valve",
       "Location": "Raipur",
@@ -67412,6 +67958,27 @@
       "Description": "WB-4721951320-Solenoid Modulator Valve",
       "Location": "Neemuch",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "473017010L",
+      "Description": "WB-473017010L-R14 RELAY VALVE",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "473017010L",
+      "Description": "WB-473017010L-R14 RELAY VALVE",
+      "Location": "Korba",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "473017010L",
+      "Description": "WB-473017010L-R14 RELAY VALVE",
+      "Location": "Raigarh",
+      "AvailableQty": 1
     },
     {
       "Brand": "WABCO",
@@ -74243,7 +74810,7 @@
       "PartNumber": "5328CKSPLUS-SD",
       "Description": "TN-5328CKSPLUS-SD-Harvestor III -102mm",
       "Location": "Raigarh",
-      "AvailableQty": 3
+      "AvailableQty": 2
     },
     {
       "Brand": "DRiV - CTOH",
@@ -74341,7 +74908,7 @@
       "PartNumber": "5330246",
       "Description": "HOLSET-5330246-CHRA-HE200WG",
       "Location": "Raipur",
-      "AvailableQty": 4
+      "AvailableQty": 3
     },
     {
       "Brand": "HOLSET",
@@ -77470,7 +78037,7 @@
       "PartNumber": "5606467",
       "Description": "HOLSET-5606467-CHRA-HE300WG",
       "Location": "Raipur",
-      "AvailableQty": 17
+      "AvailableQty": 16
     },
     {
       "Brand": "HOLSET",
@@ -94291,7 +94858,7 @@
       "PartNumber": "6584886",
       "Description": "HOLSET-6584886-CHRA-HE300WG",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "HOLSET",
@@ -95005,7 +95572,7 @@
       "PartNumber": "8415DCES-SD",
       "Description": "TN-8415DCES-SD-BD-154 / DI 3200_88.9",
       "Location": "Raipur",
-      "AvailableQty": 36
+      "AvailableQty": 34
     },
     {
       "Brand": "DRiV - LV",
@@ -95363,6 +95930,13 @@
       "Description": "PROLIFE LONG BLOCK 6BT EURO II CUMMMINS",
       "Location": "Indore",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "8840162020N",
+      "Description": "WB-8840162020N-AIR DRYER",
+      "Location": "Raipur",
+      "AvailableQty": 4
     },
     {
       "Brand": "TATA Motors",
@@ -99152,21 +99726,35 @@
       "AvailableQty": 4
     },
     {
-      "Brand": "TATA Motors",
+      "Brand": "TATA MOTORS",
+      "PartNumber": "886340000003",
+      "Description": "ASSY WHEEL RIM TRAILER 7.5X20 (S/LOCK)",
+      "Location": "Raipur",
+      "AvailableQty": 38
+    },
+    {
+      "Brand": "TATA MOTORS",
       "PartNumber": "886340000003",
       "Description": "ASSY WHEEL RIM TRAILER 7.5X20 (S/LOCK)",
       "Location": "Indore",
       "AvailableQty": 2
     },
     {
-      "Brand": "TATA Motors",
+      "Brand": "TATA MOTORS",
+      "PartNumber": "886340000004",
+      "Description": "ASSY WHEEL RIM TRAILER7.5X20(RL)(D/LOCK)",
+      "Location": "Raipur",
+      "AvailableQty": 200
+    },
+    {
+      "Brand": "TATA MOTORS",
       "PartNumber": "886340000004",
       "Description": "ASSY WHEEL RIM TRAILER7.5X20(RL)(D/LOCK)",
       "Location": "Raigarh",
       "AvailableQty": 1
     },
     {
-      "Brand": "TATA Motors",
+      "Brand": "TATA MOTORS",
       "PartNumber": "886340000004",
       "Description": "ASSY WHEEL RIM TRAILER7.5X20(RL)(D/LOCK)",
       "Location": "Indore",
@@ -110502,6 +111090,13 @@
       "Brand": "WABCO",
       "PartNumber": "8971200054",
       "Description": "WB-8971200054-DIAPHRAGM",
+      "Location": "Bilaspur",
+      "AvailableQty": 4
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "8971200054",
+      "Description": "WB-8971200054-DIAPHRAGM",
       "Location": "Ambikapur",
       "AvailableQty": 8
     },
@@ -110579,6 +111174,13 @@
       "Brand": "WABCO",
       "PartNumber": "9111558042",
       "Description": "WB-9111558042-Cylinder Head assy",
+      "Location": "Bilaspur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "9111558042",
+      "Description": "WB-9111558042-Cylinder Head assy",
       "Location": "Ambikapur",
       "AvailableQty": 3
     },
@@ -110621,6 +111223,13 @@
       "Brand": "WABCO",
       "PartNumber": "9121407302",
       "Description": "WB-9121407302-CONNECTING ROD",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "9121407302",
+      "Description": "WB-9121407302-CONNECTING ROD",
       "Location": "Indore",
       "AvailableQty": 1
     },
@@ -110635,6 +111244,13 @@
       "Brand": "WABCO",
       "PartNumber": "9121709202",
       "Description": "WB-9121709202-Comp head assy",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "9121709202",
+      "Description": "WB-9121709202-Comp head assy",
       "Location": "Indore",
       "AvailableQty": 2
     },
@@ -110644,6 +111260,13 @@
       "Description": "WB-9121709202-Comp head assy",
       "Location": "Jabalpur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "9121709242",
+      "Description": "WB-9121709242-Comp hd repair kit",
+      "Location": "Raipur",
+      "AvailableQty": 2
     },
     {
       "Brand": "WABCO",
@@ -110678,6 +111301,13 @@
       "PartNumber": "9121709242",
       "Description": "WB-9121709242-Comp hd repair kit",
       "Location": "Jabalpur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "9121709242",
+      "Description": "WB-9121709242-Comp hd repair kit",
+      "Location": "Neemuch",
       "AvailableQty": 1
     },
     {
@@ -110768,6 +111398,13 @@
       "Brand": "WABCO",
       "PartNumber": "932500191L",
       "Description": "WB-932500191L-Air Processing and distribution unit",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "932500191L",
+      "Description": "WB-932500191L-Air Processing and distribution unit",
       "Location": "Jabalpur",
       "AvailableQty": 2
     },
@@ -110836,6 +111473,13 @@
     },
     {
       "Brand": "WABCO",
+      "PartNumber": "9611700010",
+      "Description": "WB-9611700010-GHCV with Self Return",
+      "Location": "Raipur",
+      "AvailableQty": 4
+    },
+    {
+      "Brand": "WABCO",
       "PartNumber": "9611700040",
       "Description": "WB-9611700040-GHCV with Self Return",
       "Location": "Ambikapur",
@@ -110867,6 +111511,20 @@
       "PartNumber": "9611700040",
       "Description": "WB-9611700040-GHCV with Self Return",
       "Location": "Jabalpur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "9617251000",
+      "Description": "WB-9617251000-GHCV with Trailer Check",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "9700512460",
+      "Description": "WB-9700512460-Clutch servo(4\\\")",
+      "Location": "Raipur",
       "AvailableQty": 2
     },
     {
@@ -110929,6 +111587,13 @@
       "Brand": "WABCO",
       "PartNumber": "970051494L",
       "Description": "WB-970051494L-Clutch Servo",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "970051494L",
+      "Description": "WB-970051494L-Clutch Servo",
       "Location": "Ambikapur",
       "AvailableQty": 3
     },
@@ -110965,6 +111630,13 @@
       "PartNumber": "970051494L",
       "Description": "WB-970051494L-Clutch Servo",
       "Location": "Neemuch",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "970051644L",
+      "Description": "WB-970051644L-Clutch Servo",
+      "Location": "Raipur",
       "AvailableQty": 5
     },
     {
@@ -111020,6 +111692,13 @@
       "Brand": "WABCO",
       "PartNumber": "970051663L",
       "Description": "WB-970051663L-Clutch Servo",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "970051663L",
+      "Description": "WB-970051663L-Clutch Servo",
       "Location": "Ambikapur",
       "AvailableQty": 3
     },
@@ -111062,6 +111741,13 @@
       "Brand": "WABCO",
       "PartNumber": "970051664L",
       "Description": "WB-970051664L-Clutch Servo",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "970051664L",
+      "Description": "WB-970051664L-Clutch Servo",
       "Location": "Ambikapur",
       "AvailableQty": 3
     },
@@ -111091,6 +111777,13 @@
       "PartNumber": "970051664L",
       "Description": "WB-970051664L-Clutch Servo",
       "Location": "Jabalpur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "970051664L",
+      "Description": "WB-970051664L-Clutch Servo",
+      "Location": "Neemuch",
       "AvailableQty": 5
     },
     {
@@ -112411,6 +113104,13 @@
     },
     {
       "Brand": "CCC",
+      "PartNumber": "A061L204-RX",
+      "Description": "CCC-A061L204-RX -INJECTOR,DOSER-573714110197",
+      "Location": "Bilaspur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "CCC",
       "PartNumber": "A061L206",
       "Description": "CCC-CES-A061L206-LINE,DIESEL EXHAUST FLUID",
       "Location": "Raipur",
@@ -113548,7 +114248,7 @@
       "PartNumber": "A066V796",
       "Description": "CCC-A066V796-SENSOR,NITROGEN OXIDE",
       "Location": "Raipur",
-      "AvailableQty": 2
+      "AvailableQty": 1
     },
     {
       "Brand": "CCC",
@@ -113569,7 +114269,7 @@
       "PartNumber": "A066V798",
       "Description": "CCC-A066V798-SENSOR,NITROGEN OXIDE",
       "Location": "Raipur",
-      "AvailableQty": 20
+      "AvailableQty": 19
     },
     {
       "Brand": "CCC",
@@ -114192,7 +114892,7 @@
       "PartNumber": "ACL000213A0010",
       "Description": "TN-ACL000213A0010-RADIATOR COOLANT CONC 1:3 GREEN- 1.0LTR",
       "Location": "Raipur",
-      "AvailableQty": 561
+      "AvailableQty": 461
     },
     {
       "Brand": "DRiV - CTOH",
@@ -114303,8 +115003,15 @@
       "Brand": "DRiV - CTOH",
       "PartNumber": "ACL000213B0050",
       "Description": "TN-ACL000213B0050-RADIATOR COOLANT CONC 1:3 GREEN- 5.0LTR",
+      "Location": "Raigarh",
+      "AvailableQty": 40
+    },
+    {
+      "Brand": "DRiV - CTOH",
+      "PartNumber": "ACL000213B0050",
+      "Description": "TN-ACL000213B0050-RADIATOR COOLANT CONC 1:3 GREEN- 5.0LTR",
       "Location": "Indore",
-      "AvailableQty": 31
+      "AvailableQty": 15
     },
     {
       "Brand": "DRiV - CTOH",
@@ -114374,7 +115081,7 @@
       "PartNumber": "ACL00213A0050-R",
       "Description": "TN-ACL00213A0050-R-RADIATOR COOLANT CONC 1:3 - 5.0 LTR RED",
       "Location": "Indore",
-      "AvailableQty": 28
+      "AvailableQty": 20
     },
     {
       "Brand": "DRiV - CTOH",
@@ -114385,10 +115092,94 @@
     },
     {
       "Brand": "JOST",
+      "PartNumber": "AX13S-108",
+      "Description": "JOST-AX13S-108-HUB",
+      "Location": "Raipur",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX13S-109",
+      "Description": "JOST-AX13S-109-BRAKE DRUM",
+      "Location": "Raipur",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX13S-110",
+      "Description": "JOST-AX13S-110-END NUT-RH",
+      "Location": "Raipur",
+      "AvailableQty": 6
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX13S-114",
+      "Description": "JOST-AX13S-114-13 TON O-RING",
+      "Location": "Raipur",
+      "AvailableQty": 12
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX13S-115",
+      "Description": "JOST-AX13S-115-END NUT WASHER",
+      "Location": "Raipur",
+      "AvailableQty": 6
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX13S-116",
+      "Description": "JOST-AX13S-116-HUB SEAL",
+      "Location": "Raipur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX13S-149",
+      "Description": "JOST-AX13S-149-BEARING DIA 65",
+      "Location": "Raipur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX13S-150",
+      "Description": "JOST-AX13S-150-BEARING DIA 90",
+      "Location": "Raipur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX14S-104",
+      "Description": "JOST-AX14S-104-S-cam shaft- RH",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX14S-105",
+      "Description": "JOST-AX14S-105-S-cam shaft- LH",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "JOST",
       "PartNumber": "AX14S-140",
       "Description": "JOST-AX14S-140-IMPACT RING",
       "Location": "Raipur",
       "AvailableQty": 2
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX14S-195",
+      "Description": "JOST-AX14S-195-14T & 16T FORGED AXLE NUT",
+      "Location": "Raipur",
+      "AvailableQty": 6
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "AX14S-197",
+      "Description": "JOST-AX14S-197-WASHER",
+      "Location": "Raipur",
+      "AvailableQty": 6
     },
     {
       "Brand": "RSB",
@@ -114619,7 +115410,7 @@
       "PartNumber": "CBK590004",
       "Description": "RSB-CBK590004-590 JOINT CENTER BRG. U BKT. ASSY.",
       "Location": "Raipur",
-      "AvailableQty": 25
+      "AvailableQty": 16
     },
     {
       "Brand": "RSB",
@@ -114766,7 +115557,7 @@
       "PartNumber": "CBS590006",
       "Description": "RSB-CBS590006-590 JT. RUBBER HSG. SUB ASSY. (DIA 55 Bearing)",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "RSB",
@@ -116824,7 +117615,7 @@
       "PartNumber": "FLY592001",
       "Description": "RSB-FLY592001-592 180-DIA-FLANGE YOKE",
       "Location": "Raipur",
-      "AvailableQty": 16
+      "AvailableQty": 12
     },
     {
       "Brand": "RSB",
@@ -117328,14 +118119,14 @@
       "PartNumber": "GV05102T12-AD",
       "Description": "TN-GV05102T12-AD-HARVESTER B SERIES EURO III MOD- 003",
       "Location": "Raipur",
-      "AvailableQty": 11
+      "AvailableQty": 8
     },
     {
       "Brand": "DRiV - CTOH",
       "PartNumber": "GV05102T12-BD",
       "Description": "TN-GV05102T12-BD-HARVESTER B SERIES EURO III MOD- 005",
       "Location": "Raipur",
-      "AvailableQty": 7
+      "AvailableQty": 1
     },
     {
       "Brand": "DRiV - CTOH",
@@ -118529,24 +119320,45 @@
     },
     {
       "Brand": "WABCO",
+      "PartNumber": "JFR6002",
+      "Description": "WB-JFR6002 - FILER KIT SUB ASSY - AL NEW GEN HCV",
+      "Location": "Raipur",
+      "AvailableQty": 30
+    },
+    {
+      "Brand": "WABCO",
       "PartNumber": "JFR6003",
       "Description": "WB-JFR6003 - FILTER & END COVER ASSEMBLY - NEW GEN.",
       "Location": "Raipur",
       "AvailableQty": 20
     },
     {
+      "Brand": "WABCO",
+      "PartNumber": "JFR6005",
+      "Description": "WB-JFR6005 - NEW GEN RESERVOIR -HCV-AL",
+      "Location": "Raipur",
+      "AvailableQty": 4
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "JFR6006",
+      "Description": "WB-JFR6006 - AL NEW GEN. HCV RESERVOIR",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
       "Brand": "JOST",
       "PartNumber": "JG-00033019",
       "Description": "JOST-JG-00033019-Tapered roller bearing",
       "Location": "Raipur",
-      "AvailableQty": 7
+      "AvailableQty": 10
     },
     {
       "Brand": "JOST",
       "PartNumber": "JG-02002109",
       "Description": "JOST-JG-02002109-Grease seal Ø140x160/13",
       "Location": "Raipur",
-      "AvailableQty": 54
+      "AvailableQty": 55
     },
     {
       "Brand": "JOST",
@@ -118574,7 +119386,7 @@
       "PartNumber": "JG-02500160",
       "Description": "JOST-JG-02500160-O RING-160X3",
       "Location": "Raipur",
-      "AvailableQty": 74
+      "AvailableQty": 73
     },
     {
       "Brand": "JOST",
@@ -118595,7 +119407,7 @@
       "PartNumber": "JG-09291025",
       "Description": "JOST-JG-09291025-Brake lining",
       "Location": "Raipur",
-      "AvailableQty": 1
+      "AvailableQty": 3
     },
     {
       "Brand": "JOST",
@@ -118609,7 +119421,7 @@
       "PartNumber": "JG-09319019",
       "Description": "JOST-JG-09319019-Manual slack adjuster",
       "Location": "Raipur",
-      "AvailableQty": 4
+      "AvailableQty": 5
     },
     {
       "Brand": "JOST",
@@ -118623,28 +119435,28 @@
       "PartNumber": "JG-09361005",
       "Description": "JOST-JG-09361005-Spring For Brake",
       "Location": "Raipur",
-      "AvailableQty": 35
+      "AvailableQty": 37
     },
     {
       "Brand": "JOST",
       "PartNumber": "JG-09361008",
       "Description": "JOST-JG-09361008-Spring for fixed point brake Ø420 and Ø360",
       "Location": "Raipur",
-      "AvailableQty": 40
+      "AvailableQty": 42
     },
     {
       "Brand": "JOST",
       "PartNumber": "JG-09380075 ECOAT",
       "Description": "JOST-JG-09380075 ECOAT-Brake drum 420x180",
       "Location": "Raipur",
-      "AvailableQty": 4
+      "AvailableQty": 6
     },
     {
       "Brand": "JOST",
       "PartNumber": "JG-09713579-291",
       "Description": "JOST-JG-09713579-291-Wheel stud and wheel nut set",
       "Location": "Raipur",
-      "AvailableQty": 16
+      "AvailableQty": 36
     },
     {
       "Brand": "JOST",
@@ -118662,17 +119474,24 @@
     },
     {
       "Brand": "JOST",
+      "PartNumber": "JG-10500140",
+      "Description": "JOST-JG-10500140-Locknut",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "JOST",
       "PartNumber": "JG-M002564-08-20",
       "Description": "JOST-JG-M002564-08-20-Axle nut kit Right",
       "Location": "Raipur",
-      "AvailableQty": 6
+      "AvailableQty": 9
     },
     {
       "Brand": "JOST",
       "PartNumber": "JG-M007916-08-20",
       "Description": "JOST-JG-M007916-08-20-Axle nut kit left",
       "Location": "Raipur",
-      "AvailableQty": 7
+      "AvailableQty": 10
     },
     {
       "Brand": "JOST",
@@ -118700,7 +119519,21 @@
       "PartNumber": "JMS13-40000-390",
       "Description": "JOST-JMS13-40000-390-Rear Torque Arm Adj",
       "Location": "Raipur",
-      "AvailableQty": 1
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "JMS13-41000-390",
+      "Description": "JOST-JMS13-41000-390-Front Torque arm adj W/O bush",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "JMS13-41000-460",
+      "Description": "JOST-JMS13-41000-460-Rear Torque arm adj w/o bush",
+      "Location": "Raipur",
+      "AvailableQty": 5
     },
     {
       "Brand": "JOST",
@@ -118715,6 +119548,13 @@
       "Description": "JOST-JMS13-50000-460-Fixed torque arm rear assy",
       "Location": "Raipur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "JMS13-51000-390",
+      "Description": "JOST-JMS13-51000-390-Fixed torque arm front without bush",
+      "Location": "Raipur",
+      "AvailableQty": 2
     },
     {
       "Brand": "WABCO",
@@ -118743,6 +119583,20 @@
       "Description": "WB-JPF6004 - PSF Plus Pump Assy Kit -TML 2518",
       "Location": "Raipur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "JPF6005",
+      "Description": "WB-JPF6005 - TML Atulya single steer pump assy kit",
+      "Location": "Raipur",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "WABCO",
+      "PartNumber": "JPN5000",
+      "Description": "WB-ZFJPN5000 - Pump Assy TATA 12LPM",
+      "Location": "Raipur",
+      "AvailableQty": 5
     },
     {
       "Brand": "WABCO",
@@ -120205,7 +121059,7 @@
       "PartNumber": "RH0590009",
       "Description": "RSB-RH0590009-590 JT. REAR HOUSING-140 slip",
       "Location": "Raipur",
-      "AvailableQty": 5
+      "AvailableQty": 4
     },
     {
       "Brand": "RSB",
@@ -120310,7 +121164,7 @@
       "PartNumber": "RHC490M08",
       "Description": "RSB-RHC490M08-490M Ser 180 Slip Rear housing With Protective Cap",
       "Location": "Raipur",
-      "AvailableQty": 11
+      "AvailableQty": 7
     },
     {
       "Brand": "RSB",
@@ -120639,7 +121493,7 @@
       "PartNumber": "SK 2006",
       "Description": "JOST-SK 2006-Rubber bush upper",
       "Location": "Raipur",
-      "AvailableQty": 4
+      "AvailableQty": 14
     },
     {
       "Brand": "JOST",
@@ -121049,10 +121903,108 @@
     },
     {
       "Brand": "JOST",
+      "PartNumber": "SU13T00130",
+      "Description": "JOST-SU13T00130-Center nut M42x3",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU13T00141",
+      "Description": "JOST-SU13T00141-U-Bolt with nut",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU13T07028",
+      "Description": "JOST-SU13T07028-Shock Proof Bush",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU14A-025",
+      "Description": "JOST-SU14A-025-Wear washer",
+      "Location": "Raipur",
+      "AvailableQty": 18
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU14A-033",
+      "Description": "JOST-SU14A-033-Main air spring",
+      "Location": "Raipur",
+      "AvailableQty": 4
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU14A-039",
+      "Description": "JOST-SU14A-039-Lift air spring",
+      "Location": "Raipur",
+      "AvailableQty": 3
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU14A-055",
+      "Description": "JOST-SU14A-055-Lock nut M20x1.5",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU14A-056",
+      "Description": "JOST-SU14A-056-Lock nut M12x1.5",
+      "Location": "Raipur",
+      "AvailableQty": 5
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU14A-059",
+      "Description": "JOST-SU14A-059-Nyloc nut M14x1.5",
+      "Location": "Raipur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU14A-060",
+      "Description": "JOST-SU14A-060-Bolt M16x2x40",
+      "Location": "Raipur",
+      "AvailableQty": 10
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU14A-078",
+      "Description": "JOST-SU14A-078-ELBOW ADAPTOR FOR TWIN BAG M12X15 6G",
+      "Location": "Raipur",
+      "AvailableQty": 2
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU16L-001",
+      "Description": "JOST-SU16L-001-Leaf spring",
+      "Location": "Raipur",
+      "AvailableQty": 1
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU16L-043",
+      "Description": "JOST-SU16L-043-Shock proof bush",
+      "Location": "Raipur",
+      "AvailableQty": 7
+    },
+    {
+      "Brand": "JOST",
       "PartNumber": "SU16M-017",
       "Description": "JOST-SU16M-017-Fixed torque arm rear without bush",
       "Location": "Raipur",
       "AvailableQty": 1
+    },
+    {
+      "Brand": "JOST",
+      "PartNumber": "SU16T07010",
+      "Description": "JOST-SU16T07010-Leaf spring assy",
+      "Location": "Raipur",
+      "AvailableQty": 2
     },
     {
       "Brand": "TATA Motors",
@@ -121213,7 +122165,7 @@
       "PartNumber": "TMGOCI4P15W40",
       "Description": "TMGO Diesel Engine Oil CI4 Plus 15W40",
       "Location": "Tata Motors - Raipur",
-      "AvailableQty": 6
+      "AvailableQty": 5
     },
     {
       "Brand": "TATA MOTORS",
@@ -122102,7 +123054,7 @@
       "PartNumber": "UVJ590005",
       "Description": "RSB-UVJ590005-590 Jt UJ Cross (Life Time)",
       "Location": "Raipur",
-      "AvailableQty": 357
+      "AvailableQty": 309
     },
     {
       "Brand": "RSB",
@@ -122200,7 +123152,7 @@
       "PartNumber": "UVJ620002",
       "Description": "RSB-UVJ620002-620 JT. UJ CROSS ASSY.-NG",
       "Location": "Raipur",
-      "AvailableQty": 54
+      "AvailableQty": 102
     },
     {
       "Brand": "RSB",
